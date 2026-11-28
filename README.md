@@ -21,6 +21,7 @@ Tiap pelajaran berisi: ringkasan serangan, rantai serangan, kenapa berhasil, mit
 |---|-------|-------|-------|----------|------|
 | 01 | [Tectonic — Spot Oracle Manipulation](lessons/01-tectonic-2026.md) | 2026 | Cronos | $74 jt | Oracle spot dari pool tipis + collateral token sendiri |
 | 02 | [Aquifer — Fake Balance Account](lessons/02-aquifer-2026.md) | 2026 | Solana | $2,47 jt | Token account user nggak divalidasi mint-nya |
+| 03 | [Injective — Binary Options Settlement](lessons/03-injective-2026.md) | 2026 | Injective | $4,9 jt | Oracle mati → refund, desimal 18 vs 6 nggak dinormalisasi |
 
 ## Sumber
 
