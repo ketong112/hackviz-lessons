@@ -1,0 +1,16 @@
+# hackviz-lessons
+
+Catatan studi dari replay exploit beneran di [HackViz](https://hackviz.shredsecurity.io) (Shred Security) — platform gratis yang nge-visualisasiin serangan nyata langkah demi langkah.
+
+Tujuan: ngumpulin pola serangan yang bisa dipake buat hunting bug bounty (smart contract / DeFi).
+
+## Pelajaran
+
+| # | Kasus | Tahun | Chain | Kerugian | Pola |
+|---|-------|-------|-------|----------|------|
+| 01 | [Tectonic — Spot Oracle Manipulation](lessons/01-tectonic-2026.md) | 2026 | Cronos | $74 jt | Oracle spot dari pool tipis + collateral token sendiri |
+
+## Sumber
+
+- HackViz: https://hackviz.shredsecurity.io (102 exploit, 2016–2026, total $6,52 miliar)
+- Repo HackViz (open source): https://github.com/Shred-Security/hackviz
