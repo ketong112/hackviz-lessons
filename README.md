@@ -4,6 +4,8 @@ Catatan studi dari replay exploit beneran di [HackViz](https://hackviz.shredsecu
 
 Tujuan: ngumpulin pola serangan yang bisa dipake buat hunting bug bounty (smart contract / DeFi).
 
+Tiap pelajaran berisi: ringkasan serangan, rantai serangan, kenapa berhasil, mitigasi, **analisis mendalam** (kenapa ini terjadi, apakah akan terulang, apakah proyek lain sudah menutup celah ini, dan checklist buat bug bounty hunter).
+
 ## Pelajaran
 
 | # | Kasus | Tahun | Chain | Kerugian | Pola |
