@@ -13,6 +13,8 @@ Semua pelajaran di repo ini punya satu akar yang sama: **protokol percaya data m
 
 Bukan bug di kriptografi atau di logika yang rumit — tapi di asumsi "data yang masuk pasti benar". Dan ini bukan sejarah lama: semua kasus di sini terjadi di **2026**. Kelasnya masih hidup sekarang.
 
+Satu pola tambahan: yang paling sering kena justru yang terlalu percaya diri sama keamanannya — Aquifer statusnya "Audited" dan tetap kehilangan $2,47 juta; kontrak Injective jalan sesuai tulisan, yang jebol asumsinya. Audit itu snapshot, bukan jaminan.
+
 Tiap pelajaran berisi: ringkasan serangan, rantai serangan, kenapa berhasil, mitigasi, **analisis mendalam** (kenapa ini terjadi, apakah akan terulang, apakah proyek lain sudah menutup celah ini, dan checklist buat bug bounty hunter).
 
 ## Pelajaran
