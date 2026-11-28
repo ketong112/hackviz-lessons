@@ -9,6 +9,7 @@ Tujuan: ngumpulin pola serangan yang bisa dipake buat hunting bug bounty (smart 
 | # | Kasus | Tahun | Chain | Kerugian | Pola |
 |---|-------|-------|-------|----------|------|
 | 01 | [Tectonic — Spot Oracle Manipulation](lessons/01-tectonic-2026.md) | 2026 | Cronos | $74 jt | Oracle spot dari pool tipis + collateral token sendiri |
+| 02 | [Aquifer — Fake Balance Account](lessons/02-aquifer-2026.md) | 2026 | Solana | $2,47 jt | Token account user nggak divalidasi mint-nya |
 
 ## Sumber
 
